@@ -1,9 +1,11 @@
 ``REPORT MEANJS
 
 A.	THÔNG TIN NHÓM
-STT	Họ và tên	MSSV
-1	Phạm Trọng Ân	1312024
-2	Nguyễn Hửu Quân	1312461
+| STT	| Họ và tên		| MSSV		|
+| ----: | --------------------: | -----------: 	|
+| 1	| Phạm Trọng Ân	 	| 1312024	|
+| ----: | --------------------: | -----------: 	|
+|2	| Nguyễn Hửu Quân	| 1312461	|
 
 B.	NỘI DUNG
 Để thuận tiện cho việc xây dựng, quản lý và phát triển các trang web, rất nhiều các framework đã. Nổi tiếng nhất trong số đó được xây dựng phải kể đến LAMP bao gồm Linux server, Apache, MySQL và PHP. Tuy nhiên, web hiện đại yêu cầu khả năng tương tác cao hơn, đồng nghĩa với việc LAMP stack không phải là giải pháp tối ưu. Đã có rất nhiều các framework khác được xây dựng dựa trên nền tảng các ngôn ngữ khác nhau như Ruby, Python, Perl, …. Tuy nhiên, về cơ bản vẫn dựa trên LAMP và ít có sự phá cách. Thời gian gần đây, nhiều website đã được xây dựng dựa trên NodeJS tuy nhiên vẫn còn hết sức đơn giản vì NodeJS vẫn còn hết sức thô sơ. Bài viết này xin được phép giới thiệu một framework mới dựa trên NodeJS có khả năng xây dựng một trang web hoàn chỉnh dựa trên ngôn ngữ Javascript, đó là MEANJS.
