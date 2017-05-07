@@ -13,7 +13,7 @@ MEANJS là framework được xây dựng dựa trên các thành phần:
 •	AngularJS: front-end framework.
 •	NodeJS: một ứng dụng web về phía server.
 	1.	Giới thiệu MongoDB 
-MongoDb là một mã nguồn mở, là một tập tài liệu dùng cơ chế NoSQL và được viết bởi C++. MongoDB hoạt động trên các khái niệm Collection và Document, nó cung cấp hiệu suất cao, tính khả dụng cao và khả năng mở rộng dễ dàng.
+MongoDB là một mã nguồn mở, là một tập tài liệu dùng cơ chế NoSQL và được viết bởi C++. MongoDB hoạt động trên các khái niệm Collection và Document, nó cung cấp hiệu suất cao, tính khả dụng cao và khả năng mở rộng dễ dàng.
 	a.	*Khái niệm Database*
 Là một nơi chứa Collection. Mỗi Database lấy tập hợp các file riêng của nó trên hệ thống file. Mỗi MongoDB Server có thể có nhiều Database.
 	b.	*Khái niệm Collection*
@@ -106,14 +106,14 @@ Dưới đây là vài đặc điểm quan trọng biến Node.js trở thành s
 •	Không đệm: Ứng dụng Node.js không lưu trữ các dữ liệu buffer.
 •	Có giấy phép: Node.js được phát hành dựa vào MIT License.
  
-c.	*Node.js được sử dụng ở đâu*
+b.	*Node.js được sử dụng ở đâu*
 Dưới đây là các lĩnh vực mà Node.js được sử dụng như là một sự lựa chọn hoàn hảo:
 •	Các ứng dụng về I/O.
 •	Các ứng dụng về luông dữ liệu.
 •	Các ứng dụng về dữ liệu hướng đến thời gian thực.
 •	Các ứng dụng dựa vào JSON APIs.
 •	Các ứng dụng Single Page Application.
-d.	*Node.js không nên sử dụng ở đâu*
+c.	*Node.js không nên sử dụng ở đâu*
 Node.js không nên sử dụng trong các ứng dụng đòi hỏi về CPU.
 Không ràng buộc toàn vẹn nên không ứng dụng được cho các mô hình giao dịch cần độ chính xác cao, không có cơ chế transaction để phục vụ các ứng dụng ngân hàng. Dữ liệu được catching từ RAM làm trọng tâm hoạt động nên khi hoạt động cần bộ nhớ RAM lớn. Khả năng mất dữ liệu do mất điện với hiệu xuất cao do dữ liệu không được ghi lập tức.
 
@@ -128,12 +128,12 @@ NodeJs có thể coi như là nền móng của tất cả các Javascript appli
 •	Các hệ điều hành khác có thể tìm các gói cài đặt tại trang chủ của NodeJS: https://nodejs.org 
 b.	*MongoDB*
 MongoDB là một NoSQL database điển hình, các ứng dụng hiện đại đang dịch chuyển dần từ việc sử dụng MySQL sang NoSQL database và MeanJS không nằm ngoài xu thế đó. Việc cài đặt MongoDB cũng giống như node, có thể thực hiện đơn giản bằng “apt-get” hoặc “brew”.
-c.	Bower và Grunt
+c.	*Bower và Grunt*
 @$ npm install -g bower@
 @$ npm install -g grunt-cli@
  
 *2.	Cài đặt MeanJS*
-Hướng dẫn cụ thể cho việc cài đặt MeanJS có thể tìm thấy trên trang chủ của MeanJS “ https://meanjs.org ” hoặc trên Github “ https://github.com/meanjs/mean”
+Hướng dẫn cụ thể cho việc cài đặt MeanJS có thể tìm thấy trên trang chủ của MeanJS:https://meanjs.org hoặc trên Github:https://github.com/meanjs/mean
 Về cơ bản chúng ta có thể khởi tạo một MeanJS application bằng việc “clone” trực tiếp trên Github. Tuy nhiên, chúng ta có thể tạo MeanJS project dùng “Yeoman” như sau:
 Cài đặt Yeoman rất đơn giản, chỉ với: 
 @$ npm install -g yo@
