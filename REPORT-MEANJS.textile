@@ -133,7 +133,7 @@ c.	*Bower và Grunt*
 @$ npm install -g grunt-cli@
  
 *2.	Cài đặt MeanJS*
-Hướng dẫn cụ thể cho việc cài đặt MeanJS có thể tìm thấy trên trang chủ của MeanJS:https://meanjs.org hoặc trên Github:https://github.com/meanjs/mean
+Hướng dẫn cụ thể cho việc cài đặt MeanJS có thể tìm thấy trên trang chủ của MeanJS: https://meanjs.org/ hoặc trên Github: https://github.com/meanjs/mean/
 Về cơ bản chúng ta có thể khởi tạo một MeanJS application bằng việc “clone” trực tiếp trên Github. Tuy nhiên, chúng ta có thể tạo MeanJS project dùng “Yeoman” như sau:
 Cài đặt Yeoman rất đơn giản, chỉ với: 
 @$ npm install -g yo@
