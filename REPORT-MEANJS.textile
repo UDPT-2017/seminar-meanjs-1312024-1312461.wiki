@@ -174,16 +174,18 @@ Tại đây ta nhập các thông tin tương ứng về ứng dụng chúng ta 
 Sau đó ta cài các bộ này bằng lệnh: @npm install@
 
 bc. {
-  "name": "sample_blog",
-  "description": "Make sample blog with MEAN",
-  "version": "1.0.0",
+  "name": "a-blog",
+  "description": "A Blog",
+  "version": "0.0.1",
   "private": true,
   "dependencies": {
-        "express": "4.14.0",
-        "mongoose" : "4.5.7",
-        "pug" : "2.0.0-beta4"}
+    	"express": "latest",
+    	"mongoose" : "latest",
+    	"jade" : "latest",
+   	"body-parser" : "latest",
+   	"connect-multiparty" : "latest"
+  	}
 }
-
 *3.	Dùng Jade template để tạo giao diện ứng dụng*
 File master.jade:
 
