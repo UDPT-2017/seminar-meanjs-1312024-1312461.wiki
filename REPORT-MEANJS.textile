@@ -186,6 +186,7 @@ bc. {
    	"connect-multiparty" : "latest"
   	}
 }
+
 *3.	Dùng Jade template để tạo giao diện ứng dụng*
 File master.jade:
 
